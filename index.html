@@ -280,6 +280,12 @@ button.wrong{background:rgba(255,133,119,.18);border-color:var(--bad)}
 .board .empty{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;color:var(--mute);padding:28px}
 .best b{color:#fff}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* tabletas y pantallas grandes: la app se estira para llenar la pantalla */
+@media(min-width:700px){body{font-size:18px}.wrap{max-width:min(96vw,980px);padding-left:max(3vw,24px);padding-right:max(3vw,24px)}.tabs{max-width:min(96vw,980px)}
+.slide{max-width:none}.gauge{max-width:none}.needle{max-width:none}.bars{max-width:none}.q,.tag,.over p{max-width:none}.sheet{max-height:min(74vh,900px)}.track{height:280px}
+.settings,.stage{padding-left:22px;padding-right:22px}.actions .big,button.big{min-height:56px;font-size:18px}}
+@media(min-width:1000px){body{font-size:19px}.wrap{max-width:min(96vw,1240px)}.tabs{max-width:min(96vw,1240px)}.sheet{max-height:min(80vh,1100px)}.track{height:330px}}
+@media(min-width:700px) and (orientation:landscape){.sheet{max-height:min(78vh,1000px)}}
 @media(max-width:420px){.track{height:230px}h2{font-size:28px}}@media(max-width:340px){.logo span{display:none}}
 </style>
 </head>
@@ -543,7 +549,7 @@ button.wrong{background:rgba(255,133,119,.18);border-color:var(--bad)}
       <div><b>Récords</b><span>Tus 10 mejores partidas de cada modo.</span></div><i>›</i></button>
   </div>
   <p class="best" id="bests"></p>
-  <p class="best" style="opacity:.6">Versión 1 dic · 2</p>
+  <p class="best" style="opacity:.6">Versión 1 dic · 3</p>
 </section>
 
 <!-- INTERVALOS -->
